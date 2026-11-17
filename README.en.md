@@ -10,8 +10,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/built_for-Claude_Code-0b1f3f?style=flat-square" alt="Built for Claude Code">
   <img src="https://img.shields.io/badge/version-10-1d4ed8?style=flat-square" alt="Version 10">
-  <img src="https://img.shields.io/badge/commits-350%2B-2563eb?style=flat-square" alt="Over 350 commits">
-  <img src="https://img.shields.io/badge/ADRs-11-3b82f6?style=flat-square" alt="11 ADRs">
+  <img src="https://img.shields.io/badge/commits-450%2B-2563eb?style=flat-square" alt="Over 450 commits">
+  <img src="https://img.shields.io/badge/ADRs-12-3b82f6?style=flat-square" alt="12 ADRs">
   <img src="https://img.shields.io/badge/languages-11-60a5fa?style=flat-square" alt="Conventions for 11 languages">
 </p>
 
