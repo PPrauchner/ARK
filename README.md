@@ -9,9 +9,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/feito_para-Claude_Code-0b1f3f?style=flat-square" alt="Feito para Claude Code">
-  <img src="https://img.shields.io/badge/versão-10-1d4ed8?style=flat-square" alt="Versão 10">
-  <img src="https://img.shields.io/badge/commits-450%2B-2563eb?style=flat-square" alt="Mais de 450 commits">
-  <img src="https://img.shields.io/badge/ADRs-12-3b82f6?style=flat-square" alt="12 ADRs">
+  <img src="https://img.shields.io/badge/versão-12-1d4ed8?style=flat-square" alt="Versão 12">
+  <img src="https://img.shields.io/badge/commits-500%2B-2563eb?style=flat-square" alt="Mais de 500 commits">
+  <img src="https://img.shields.io/badge/ADRs-16-3b82f6?style=flat-square" alt="16 ADRs">
   <img src="https://img.shields.io/badge/linguagens-11-60a5fa?style=flat-square" alt="Convenções para 11 linguagens">
 </p>
 
@@ -135,8 +135,10 @@ equipe não leva o kit junto no histórico.
 Num repositório público, qualquer pessoa pode comentar numa issue, e um agente com
 acesso ao terminal não deveria obedecer a um desconhecido. Por isso, o agente só lê
 os comentários de quem tem permissão de escrita no repositório. Os outros são
-descartados antes de chegar a ele. Os revisores nem têm terminal: recebem o diff e o
-PR em arquivo e só leem.
+descartados antes de chegar a ele. A exceção é a triagem, que eu faço junto com o
+agente: ali ele precisa ver a resposta de quem abriu a issue, então lê todos os
+comentários, mas os de fora chegam marcados e valem como informação, nunca como
+pedido. Os revisores nem têm terminal: recebem o diff e o PR em arquivo e só leem.
 
 </div>
 
@@ -147,7 +149,7 @@ PR em arquivo e só leem.
 Uma versão inicial do ARK organizou o trabalho da equipe de seis pessoas do
 [SAGA](https://github.com/PPrauchner/SAGA-Sistema-de-Acompanhamento-e-Gestao-Academica),
 um sistema de gestão para programas de pós-graduação. Desde então ele chegou à
-versão 10 e hoje roda nos meus repositórios, de trabalhos da faculdade a um sistema
+versão 12 e hoje roda nos meus repositórios, de trabalhos da faculdade a um sistema
 em produção de uma ONG.
 
 </div>

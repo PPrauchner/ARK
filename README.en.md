@@ -9,9 +9,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/built_for-Claude_Code-0b1f3f?style=flat-square" alt="Built for Claude Code">
-  <img src="https://img.shields.io/badge/version-10-1d4ed8?style=flat-square" alt="Version 10">
-  <img src="https://img.shields.io/badge/commits-450%2B-2563eb?style=flat-square" alt="Over 450 commits">
-  <img src="https://img.shields.io/badge/ADRs-12-3b82f6?style=flat-square" alt="12 ADRs">
+  <img src="https://img.shields.io/badge/version-12-1d4ed8?style=flat-square" alt="Version 12">
+  <img src="https://img.shields.io/badge/commits-500%2B-2563eb?style=flat-square" alt="Over 500 commits">
+  <img src="https://img.shields.io/badge/ADRs-16-3b82f6?style=flat-square" alt="16 ADRs">
   <img src="https://img.shields.io/badge/languages-11-60a5fa?style=flat-square" alt="Conventions for 11 languages">
 </p>
 
@@ -137,8 +137,11 @@ team repo doesn't carry the kit along in its history.
 On a public repository anyone can comment on an issue, and an agent with terminal
 access shouldn't take orders from a stranger. So the agent only reads comments from
 people with write access to the repository; the rest are dropped before they reach
-it. The reviewers don't even get a terminal: they receive the diff and the PR as
-files and only read.
+it. The exception is triage, which I do together with the agent: there it needs to
+see the reply from whoever opened the issue, so it reads every comment, but the
+outside ones arrive flagged and count as information, never as requests. The
+reviewers don't even get a terminal: they receive the diff and the PR as files and
+only read.
 
 </div>
 
@@ -148,7 +151,7 @@ files and only read.
 
 An early version of ARK organized the work of the six-person team behind
 [SAGA](https://github.com/PPrauchner/SAGA-Sistema-de-Acompanhamento-e-Gestao-Academica),
-a management system for graduate programs. It has since reached version 10
+a management system for graduate programs. It has since reached version 12
 and now runs across my repositories, from college assignments to a production
 system for a nonprofit.
 
