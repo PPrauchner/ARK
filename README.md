@@ -9,8 +9,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/feito_para-Claude_Code-0b1f3f?style=flat-square" alt="Feito para Claude Code">
-  <img src="https://img.shields.io/badge/versão-13-1d4ed8?style=flat-square" alt="Versão 13">
-  <img src="https://img.shields.io/badge/commits-500%2B-2563eb?style=flat-square" alt="Mais de 500 commits">
+  <img src="https://img.shields.io/badge/versão-14-1d4ed8?style=flat-square" alt="Versão 14">
+  <img src="https://img.shields.io/badge/commits-600%2B-2563eb?style=flat-square" alt="Mais de 600 commits">
   <img src="https://img.shields.io/badge/ADRs-16-3b82f6?style=flat-square" alt="16 ADRs">
   <img src="https://img.shields.io/badge/linguagens-11-60a5fa?style=flat-square" alt="Convenções para 11 linguagens">
 </p>
@@ -81,9 +81,10 @@ não mergeia no tronco. Essa decisão continua sendo de uma pessoa.
 <div align="justify">
 
 O `/afk-queue` é o meio-termo: pega um lote de issues e implementa todas numa
-branch só, que vira um PR para eu revisar. Quando as issues não dependem umas das
-outras, várias rodam ao mesmo tempo, cada uma na sua cópia do repositório, e só as
-que terminaram bem entram na branch.
+branch só, que vira um PR para eu revisar. Quando o projeto sabe preparar uma cópia
+nova do repositório e rodar os testes nela, várias issues rodam ao mesmo tempo, cada
+uma na sua cópia, e só as que terminaram bem entram na branch. As que dependem de
+outra esperam a rodada seguinte, já com a dependência integrada.
 
 </div>
 
@@ -157,7 +158,7 @@ pedido. Os revisores nem têm terminal: recebem o diff e o PR em arquivo e só l
 Uma versão inicial do ARK organizou o trabalho da equipe de seis pessoas do
 [SAGA](https://github.com/PPrauchner/SAGA-Sistema-de-Acompanhamento-e-Gestao-Academica),
 um sistema de gestão para programas de pós-graduação. Desde então ele chegou à
-versão 13 e hoje roda nos meus repositórios, de trabalhos da faculdade a um sistema
+versão 14 e hoje roda nos meus repositórios, de trabalhos da faculdade a um sistema
 em produção de uma ONG.
 
 </div>

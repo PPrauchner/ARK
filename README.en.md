@@ -9,8 +9,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/built_for-Claude_Code-0b1f3f?style=flat-square" alt="Built for Claude Code">
-  <img src="https://img.shields.io/badge/version-13-1d4ed8?style=flat-square" alt="Version 13">
-  <img src="https://img.shields.io/badge/commits-500%2B-2563eb?style=flat-square" alt="Over 500 commits">
+  <img src="https://img.shields.io/badge/version-14-1d4ed8?style=flat-square" alt="Version 14">
+  <img src="https://img.shields.io/badge/commits-600%2B-2563eb?style=flat-square" alt="Over 600 commits">
   <img src="https://img.shields.io/badge/ADRs-16-3b82f6?style=flat-square" alt="16 ADRs">
   <img src="https://img.shields.io/badge/languages-11-60a5fa?style=flat-square" alt="Conventions for 11 languages">
 </p>
@@ -82,9 +82,11 @@ a person's.
 <div align="justify">
 
 `/afk-queue` is the middle ground: it takes a batch of issues and implements them
-all on a single branch, which becomes one PR for me to review. When the issues don't
-depend on each other, several run at once, each in its own copy of the repository,
-and only the ones that finished cleanly make it into the branch.
+all on a single branch, which becomes one PR for me to review. When the project knows
+how to set up a fresh copy of the repository and run the tests in it, several issues
+run at once, each in its own copy, and only the ones that finished cleanly make it
+into the branch. Issues that depend on another one wait for the next round, with
+that dependency already merged in.
 
 </div>
 
@@ -159,7 +161,7 @@ only read.
 
 An early version of ARK organized the work of the six-person team behind
 [SAGA](https://github.com/PPrauchner/SAGA-Sistema-de-Acompanhamento-e-Gestao-Academica),
-a management system for graduate programs. It has since reached version 13
+a management system for graduate programs. It has since reached version 14
 and now runs across my repositories, from college assignments to a production
 system for a nonprofit.
 
