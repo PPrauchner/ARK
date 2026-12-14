@@ -9,7 +9,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/built_for-Claude_Code-0b1f3f?style=flat-square" alt="Built for Claude Code">
-  <img src="https://img.shields.io/badge/version-12-1d4ed8?style=flat-square" alt="Version 12">
+  <img src="https://img.shields.io/badge/version-13-1d4ed8?style=flat-square" alt="Version 13">
   <img src="https://img.shields.io/badge/commits-500%2B-2563eb?style=flat-square" alt="Over 500 commits">
   <img src="https://img.shields.io/badge/ADRs-16-3b82f6?style=flat-square" alt="16 ADRs">
   <img src="https://img.shields.io/badge/languages-11-60a5fa?style=flat-square" alt="Conventions for 11 languages">
@@ -96,6 +96,14 @@ pushing.
 
 </div>
 
+<div align="justify">
+
+When several PRs are waiting for review, `/review-pr` reviews them all in a single
+call, with the reviewers working at the same time, and returns a summary with the
+result for each one. If a PR's CI can't be read, it never comes out as approved.
+
+</div>
+
 <h2 align="center">Design decisions</h2>
 
 <div align="justify">
@@ -151,7 +159,7 @@ only read.
 
 An early version of ARK organized the work of the six-person team behind
 [SAGA](https://github.com/PPrauchner/SAGA-Sistema-de-Acompanhamento-e-Gestao-Academica),
-a management system for graduate programs. It has since reached version 12
+a management system for graduate programs. It has since reached version 13
 and now runs across my repositories, from college assignments to a production
 system for a nonprofit.
 
