@@ -9,7 +9,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/feito_para-Claude_Code-0b1f3f?style=flat-square" alt="Feito para Claude Code">
-  <img src="https://img.shields.io/badge/versão-14-1d4ed8?style=flat-square" alt="Versão 14">
+  <img src="https://img.shields.io/badge/versão-15-1d4ed8?style=flat-square" alt="Versão 15">
   <img src="https://img.shields.io/badge/commits-600%2B-2563eb?style=flat-square" alt="Mais de 600 commits">
   <img src="https://img.shields.io/badge/ADRs-16-3b82f6?style=flat-square" alt="16 ADRs">
   <img src="https://img.shields.io/badge/linguagens-11-60a5fa?style=flat-square" alt="Convenções para 11 linguagens">
@@ -158,7 +158,7 @@ pedido. Os revisores nem têm terminal: recebem o diff e o PR em arquivo e só l
 Uma versão inicial do ARK organizou o trabalho da equipe de seis pessoas do
 [SAGA](https://github.com/PPrauchner/SAGA-Sistema-de-Acompanhamento-e-Gestao-Academica),
 um sistema de gestão para programas de pós-graduação. Desde então ele chegou à
-versão 14 e hoje roda nos meus repositórios, de trabalhos da faculdade a um sistema
+versão 15 e hoje roda nos meus repositórios, de trabalhos da faculdade a um sistema
 em produção de uma ONG.
 
 </div>

@@ -9,7 +9,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/built_for-Claude_Code-0b1f3f?style=flat-square" alt="Built for Claude Code">
-  <img src="https://img.shields.io/badge/version-14-1d4ed8?style=flat-square" alt="Version 14">
+  <img src="https://img.shields.io/badge/version-15-1d4ed8?style=flat-square" alt="Version 15">
   <img src="https://img.shields.io/badge/commits-600%2B-2563eb?style=flat-square" alt="Over 600 commits">
   <img src="https://img.shields.io/badge/ADRs-16-3b82f6?style=flat-square" alt="16 ADRs">
   <img src="https://img.shields.io/badge/languages-11-60a5fa?style=flat-square" alt="Conventions for 11 languages">
@@ -161,7 +161,7 @@ only read.
 
 An early version of ARK organized the work of the six-person team behind
 [SAGA](https://github.com/PPrauchner/SAGA-Sistema-de-Acompanhamento-e-Gestao-Academica),
-a management system for graduate programs. It has since reached version 14
+a management system for graduate programs. It has since reached version 15
 and now runs across my repositories, from college assignments to a production
 system for a nonprofit.
 
