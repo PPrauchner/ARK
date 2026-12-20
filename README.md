@@ -9,10 +9,10 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/feito_para-Claude_Code-0b1f3f?style=flat-square" alt="Feito para Claude Code">
-  <img src="https://img.shields.io/badge/versão-15-1d4ed8?style=flat-square" alt="Versão 15">
-  <img src="https://img.shields.io/badge/commits-600%2B-2563eb?style=flat-square" alt="Mais de 600 commits">
-  <img src="https://img.shields.io/badge/ADRs-16-3b82f6?style=flat-square" alt="16 ADRs">
-  <img src="https://img.shields.io/badge/linguagens-11-60a5fa?style=flat-square" alt="Convenções para 11 linguagens">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPPrauchner%2FARK%2Fmain%2Fassets%2Fbadges.json&style=flat-square&query=%24.version&label=vers%C3%A3o&color=1d4ed8" alt="Versão atual">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPPrauchner%2FARK%2Fmain%2Fassets%2Fbadges.json&style=flat-square&query=%24.commits&label=commits&color=2563eb" alt="Total de commits">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPPrauchner%2FARK%2Fmain%2Fassets%2Fbadges.json&style=flat-square&query=%24.adrs&label=ADRs&color=3b82f6" alt="ADRs">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FPPrauchner%2FARK%2Fmain%2Fassets%2Fbadges.json&style=flat-square&query=%24.languages&label=linguagens&color=60a5fa" alt="Linguagens com convenções">
 </p>
 
 <div align="justify">
